@@ -55,9 +55,9 @@ Ostium can be used for:
 
 ## 🔗 External Resources
 
-- GitHub Repository
-- Official Website
-- YouTube Channel
+- [GitHub Repository](https://github.com/icaza/Ostium-Osint-Browser)
+- [Official Website](https://veydunet.com/)
+- [YouTube Channel](https://www.youtube.com/@lexplikateur)
 
 ---
 
