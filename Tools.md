@@ -5,6 +5,12 @@ Each tool has its own documentation page with a dedicated video tutorial.
 
 ---
 
+## 🤖 OOB Ai (Ollama client)
+
+- [Start the Ollama client with Ostium Osint Browser](Start-the-Ollama-client)
+
+---
+
 ## 🧩 Browser & Navigation
 
 - [Add automatically selected text to clipboard](Add-automatically-selected-text-to-clipboard)
@@ -61,6 +67,7 @@ Each tool has its own documentation page with a dedicated video tutorial.
 
 ## 📊 Data Processing & Visualization
 
+- [Semantic text analysis](Semantic-text-analysis)
 - [Build URLs](Build-URLs)
 - [GET request and HTML table creation](GET-request-and-HTML-table-creation)
 - [Open large JSON file and create HTML table](Open-large-JSON-file-and-create-HTML-table)
@@ -72,6 +79,7 @@ Each tool has its own documentation page with a dedicated video tutorial.
 
 ## 📁 Files & System Tools
 
+- [Convert PDF to TXT format](Convert-PDF-to-TXT-format)
 - [Save Page to PDF](Save-Page-to-PDF)
 - [Save cookies in a text file](Save-cookies-in-a-text-file)
 - [Add Directory Backup](Add-Directory-Backup)
