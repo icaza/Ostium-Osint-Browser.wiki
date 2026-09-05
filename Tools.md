@@ -8,6 +8,7 @@ Each tool has its own documentation page with a dedicated video tutorial.
 ## 🤖 OOB Ai (Ollama client)
 
 - [Start the Ollama client with Ostium Osint Browser](Start-the-Ollama-client)
+- [View all your prompts and save them in various formats](Load-AI-prompt-history-and-save-it)
 
 ---
 
