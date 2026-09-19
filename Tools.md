@@ -80,6 +80,7 @@ Each tool has its own documentation page with a dedicated video tutorial.
 
 ## 📁 Files & System Tools
 
+- [Resume an existing Session or assign it a custom name](Resume-an-existing-Session-or-assign-it-a-custom-name)
 - [Convert PDF to TXT format](Convert-PDF-to-TXT-format)
 - [Save Page to PDF](Save-Page-to-PDF)
 - [Save cookies in a text file](Save-cookies-in-a-text-file)
